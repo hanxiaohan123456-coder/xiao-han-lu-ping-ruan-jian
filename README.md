@@ -4,8 +4,8 @@ Windows 桌面录屏工具。本仓库用于存放软件安装包与相关脚本
 
 ## 下载与安装
 
-1. 进入本仓库的 [Releases](../../releases) 页面，下载最新版本的 `韩晓寒录屏软件.exe`（约 199 MB）。
-2. 双击 `韩晓寒录屏软件.exe` 即可运行；如需安装到本机，按程序提示操作。
+1. 进入本仓库的 [Releases](../../releases) 页面，下载最新版本的 `HanXiaohanRecorder.exe`（即「韩晓寒录屏软件」，约 199 MB）。
+2. 双击 `HanXiaohanRecorder.exe` 即可运行；如需安装到本机，按程序提示操作。
 
 > **为什么安装包在 Releases 里？**
 > 安装包大小为 208,821,221 字节（约 199 MiB），超过 GitHub 仓库单文件 100 MB 的限制，因此以 Release 附件形式提供下载，不直接提交到 Git 仓库中。
@@ -18,6 +18,6 @@ Windows 桌面录屏工具。本仓库用于存放软件安装包与相关脚本
 
 | 文件 | 位置 | 说明 |
 | --- | --- | --- |
-| `韩晓寒录屏软件.exe` | Releases 附件 | Windows 可执行程序 |
+| `HanXiaohanRecorder.exe` | Releases 附件 | Windows 可执行程序（韩晓寒录屏软件） |
 | `uninstall.ps1` | 仓库根目录 | 卸载脚本 |
 | `README.md` | 仓库根目录 | 本说明文档 |
